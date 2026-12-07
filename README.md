@@ -12,6 +12,16 @@ The real repo belongs to the company and stays private. This repo is the public 
   <img src="screenshots/student-path.png" alt="The student path for a marketing student: Discover, Connect, Skill Development, Internship, and Job" width="98%">
 </p>
 
+These screenshots show the real app running on my machine against made-up data, because the production backend no longer exists. Every name, group, and worksite in them is fictional.
+
+<p>
+  <img src="screenshots/instructor-home.jpg" alt="Instructor home: a table of students with their worksite, percent of surveys completed, and percent of modules completed" width="98%">
+</p>
+<p>
+  <img src="screenshots/learn.jpg" alt="A student's Learn page: the suggested next module, the module list, and recent tasks with points" width="49%">
+  <img src="screenshots/builder.jpg" alt="The module builder editing a lesson with text, an image, and a multiple-choice question, next to buttons for adding each block type" width="49%">
+</p>
+
 ## Architecture
 
 ```mermaid
@@ -64,7 +74,7 @@ The role lives in the Supabase user's metadata, and it decides which table (stud
 **Surveys that people actually finished.** An instructor writes a survey and assigns it to their students. Each survey records who has completed it, so:
 
 - Every student sees a to-do list of the surveys they haven't finished yet.
-- The admin home page shows each student's completion rate, which is surveys completed divided by all of that admin's surveys.
+- The instructor home page shows each student's survey completion rate next to their module progress.
 - Students can turn on web push notifications through OneSignal.
 
 This is the feature behind the 73% jump in completion.
